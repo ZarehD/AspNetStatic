@@ -15,7 +15,7 @@ var onlyServeStaticContent = "SHOW_STATIC_CONTENT_ONLY".Equals(
 // The SSG launchSettings config adds the "ssg" command-line 
 // argument used by the HasExitWhenDoneArg extension method.
 //-----------------------------------------------------------
-var runningInSsgMode = args.HasExitWhenDoneArg();
+var runningInSsgMode = args.HasSsgArg();
 
 
 var builder = WebApplication.CreateBuilder(args);
@@ -78,3 +78,11 @@ if (!onlyServeStaticContent)
 }
 
 app.Run();
+
+#if DEBUG
+if (runningInSsgMode)
+{
+	Console.WriteLine("Press any Key to exit...");
+	Console.ReadKey();
+}
+#endif
