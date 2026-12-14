@@ -37,7 +37,7 @@ builder.Services.AddSingleton<IStaticResourcesInfoProvider>(
 	.Add(builder.Environment.GetWebRootBinResources(
 		["favicon.ico"]))
 	.Add(builder.Environment.GetWebRootBinResources(
-		["lib/bootstrap/license",
+		["lib/bootstrap/dist/license",
 		"lib/jquery*/license.*"],
 		dontOptimize: true))
 	);
@@ -113,7 +113,7 @@ if (allowSSG)
 app.Run();
 
 #if DEBUG
-if (!exitWhenDone)
+if (exitWhenDone)
 {
 	Console.WriteLine("Press any Key to exit...");
 	Console.ReadKey();
