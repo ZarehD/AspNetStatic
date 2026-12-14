@@ -66,7 +66,7 @@ public class FallbackMiddlewareTests
 
 
 
-	[DataTestMethod]
+	[TestMethod]
 	[DataRow("/blog/article1", "/blog/article1.html", false)]
 	[DataRow("/blog/article1", "/blog/article1/index.html", true)]
 	[DataRow("/blog/article1/", "/blog/article1/index.html", false)]
@@ -134,7 +134,7 @@ public class FallbackMiddlewareTests
 	}
 
 
-	[DataTestMethod]
+	[TestMethod]
 	[DataRow("/doc/", "/doc/index.html", true)]
 	[DataRow("/doc/p1", C_File_Doc_P1, false)]
 	[DataRow("/doc/p1", "/doc/p1.html", true)]
@@ -206,7 +206,7 @@ public class FallbackMiddlewareTests
 	}
 
 
-	[DataTestMethod]
+	[TestMethod]
 	[DataRow("/doc/page-a.html", "/doc/page-a", false)]
 	[DataRow("/doc/page-b/index.html", "/doc/page-b", true)]
 	[DataRow(C_File_Doc_P1, "/doc/p1", false)]

@@ -17,7 +17,7 @@ public class DefaultMarkupOptimizerTests
 
 
 
-	[DataTestMethod]
+	[TestMethod]
 	[DataRow("file.abcd", OptimizationType.Auto)]
 	[DataRow("file.abcd", OptimizationType.None)]
 	[DataRow("file.htm", OptimizationType.Auto)]

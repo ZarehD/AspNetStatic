@@ -5,7 +5,7 @@
 	{
 		#region HasSameText...
 
-		[DataTestMethod]
+		[TestMethod]
 		[DataRow("abc", "abc", true)]
 		[DataRow("a-a", "a-a", true)]
 		[DataRow("abc", "xyz", false)]
@@ -23,7 +23,7 @@
 
 		#region StartsWith...
 
-		[DataTestMethod]
+		[TestMethod]
 		[DataRow("doc", '/', false, "/doc")]
 		[DataRow("/doc", '/', false, "/doc")]
 		[DataRow("", '/', false, "/")]
@@ -37,7 +37,7 @@
 			Assert.AreEqual(expected, actual, ignoreCase: true);
 		}
 
-		[DataTestMethod]
+		[TestMethod]
 		[DataRow("doc", "/", false, "/doc")]
 		[DataRow("/doc", "/", false, "/doc")]
 		[DataRow("", "/", false, "/")]
@@ -52,7 +52,7 @@
 		}
 
 
-		[DataTestMethod]
+		[TestMethod]
 		[DataRow("doc", '/', "doc")]
 		[DataRow("/doc", '/', "doc")]
 		[DataRow("", '/', "")]
@@ -64,7 +64,7 @@
 			Assert.AreEqual(expected, actual, ignoreCase: true);
 		}
 
-		[DataTestMethod]
+		[TestMethod]
 		[DataRow("doc", "/", "doc")]
 		[DataRow("/doc", "/", "doc")]
 		[DataRow("", "/", "")]
@@ -81,7 +81,7 @@
 
 		#region EndsWith...
 
-		[DataTestMethod]
+		[TestMethod]
 		[DataRow("doc", '/', false, "doc/")]
 		[DataRow("/doc/", '/', false, "/doc/")]
 		[DataRow("", '/', false, "/")]
@@ -95,7 +95,7 @@
 			Assert.AreEqual(expected, actual, ignoreCase: true);
 		}
 
-		[DataTestMethod]
+		[TestMethod]
 		[DataRow("doc", "/", false, "doc/")]
 		[DataRow("/doc/", "/", false, "/doc/")]
 		[DataRow("", "/", false, "/")]
@@ -110,7 +110,7 @@
 		}
 
 
-		[DataTestMethod]
+		[TestMethod]
 		[DataRow("doc", '/', "doc")]
 		[DataRow("doc/", '/', "doc")]
 		[DataRow("", '/', "")]
@@ -122,7 +122,7 @@
 			Assert.AreEqual(expected, actual, ignoreCase: true);
 		}
 
-		[DataTestMethod]
+		[TestMethod]
 		[DataRow("doc", "/", "doc")]
 		[DataRow("doc/", "/", "doc")]
 		[DataRow("", "/", "")]

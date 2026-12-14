@@ -14,7 +14,7 @@ public class DefaultJsOptimizerTests
 
 
 
-	[DataTestMethod]
+	[TestMethod]
 	[DataRow("file.abcd", OptimizationType.Auto)]
 	[DataRow("file.abcd", OptimizationType.None)]
 	[DataRow("file.abcd", OptimizationType.Js)]

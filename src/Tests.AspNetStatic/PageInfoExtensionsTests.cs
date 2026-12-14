@@ -24,7 +24,7 @@ public class PageInfoExtensionsTests
 		]);
 
 
-	[DataTestMethod]
+	[TestMethod]
 	[DataRow("abc/", false, false)]
 	[DataRow("/abc", false, false)]
 	[DataRow("/abc/", false, false)]
@@ -44,7 +44,7 @@ public class PageInfoExtensionsTests
 		Assert.AreEqual(expected, actual);
 	}
 
-	[DataTestMethod]
+	[TestMethod]
 	[DataRow("abc/", false, false)]
 	[DataRow("/abc", false, false)]
 	[DataRow("/abc/", false, false)]
@@ -69,7 +69,7 @@ public class PageInfoExtensionsTests
 	}
 
 
-	[DataTestMethod]
+	[TestMethod]
 	[DataRow("abc/", false, false)]
 	[DataRow("/abc", false, false)]
 	[DataRow("/abc/", false, false)]
@@ -90,7 +90,7 @@ public class PageInfoExtensionsTests
 		Assert.AreEqual(expected, actual);
 	}
 
-	[DataTestMethod]
+	[TestMethod]
 	[DataRow("abc/", false, false)]
 	[DataRow("/abc", false, false)]
 	[DataRow("/abc/", false, false)]

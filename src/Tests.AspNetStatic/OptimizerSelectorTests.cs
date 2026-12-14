@@ -18,7 +18,7 @@ public class OptimizerSelectorTests
 
 	//-
 
-	[DataTestMethod]
+	[TestMethod]
 	[DataRow(OptimizationType.Auto)]
 	[DataRow(OptimizationType.Html)]
 	[DataRow(OptimizationType.None)]
@@ -44,7 +44,7 @@ public class OptimizerSelectorTests
 	}
 
 
-	[DataTestMethod]
+	[TestMethod]
 	[DataRow(OptimizationType.Auto)]
 	[DataRow(OptimizationType.Css)]
 	[DataRow(OptimizationType.None)]
@@ -70,7 +70,7 @@ public class OptimizerSelectorTests
 	}
 
 
-	[DataTestMethod]
+	[TestMethod]
 	[DataRow(OptimizationType.Auto)]
 	[DataRow(OptimizationType.Js)]
 	[DataRow(OptimizationType.None)]
@@ -96,7 +96,7 @@ public class OptimizerSelectorTests
 	}
 
 
-	[DataTestMethod]
+	[TestMethod]
 	[DataRow(OptimizationType.Auto)]
 	[DataRow(OptimizationType.Bin)]
 	[DataRow(OptimizationType.None)]

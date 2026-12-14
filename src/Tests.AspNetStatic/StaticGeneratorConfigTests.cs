@@ -49,7 +49,7 @@ public class StaticGeneratorConfigTests
 
 	//-
 
-	[DataTestMethod]
+	[TestMethod]
 	[DataRow(true, true, true, true)]
 	[DataRow(false, false, false, false)]
 	[DataRow(false, false, false, true)]
@@ -90,7 +90,7 @@ public class StaticGeneratorConfigTests
 			actual.OptimizerSelector);
 	}
 
-	[DataTestMethod]
+	[TestMethod]
 	[DataRow(true, true, true, true)]
 	[DataRow(false, false, false, false)]
 	[DataRow(false, false, false, true)]
