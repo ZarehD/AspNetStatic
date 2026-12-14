@@ -1,7 +1,7 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
 	<PropertyGroup>
-		<TargetFrameworks>net10.0;net9.0;net8.0</TargetFrameworks>
+		<TargetFrameworks>net11.0;net10.0;net9.0;net8.0</TargetFrameworks>
 		<ImplicitUsings>enable</ImplicitUsings>
 		<Nullable>enable</Nullable>
 	</PropertyGroup>
@@ -26,9 +26,9 @@
 		<Company>Zareh DerGevorkian</Company>
 		<PublisherName>Zareh DerGevorkian</PublisherName>
 		<Product>AspNetStatic</Product>
-		<Copyright>Copyright 2023-2026 Zareh DerGevorkian. All rights reserved</Copyright>
+		<Copyright>Copyright 2023 Zareh DerGevorkian. All rights reserved</Copyright>
 		<Description>Transforms ASP.NET Core into a static site generator.</Description>
-		<Version>0.27.8</Version>
+		<Version>0.28.0</Version>
 	</PropertyGroup>
 
 	<ItemGroup>
@@ -36,10 +36,10 @@
 	</ItemGroup>
 
 	<ItemGroup>
-		<PackageReference Include="TestableIO.System.IO.Abstractions" Version="22.1.1" />
-		<PackageReference Include="TestableIO.System.IO.Abstractions.Wrappers" Version="22.1.1" />
-		<PackageReference Include="ThrowGuard" Version="1.2.0" />
-		<PackageReference Include="WebMarkupMin.Core" Version="2.21.0" />
+		<PackageReference Include="TestableIO.System.IO.Abstractions" Version="23.1.1" />
+		<PackageReference Include="TestableIO.System.IO.Abstractions.Wrappers" Version="23.1.1" />
+		<PackageReference Include="ThrowGuard" Version="1.3.0" />
+		<PackageReference Include="WebMarkupMin.Core" Version="2.25.0" />
 	</ItemGroup>
 
 	<ItemGroup>
